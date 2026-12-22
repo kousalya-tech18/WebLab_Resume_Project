@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Academic projects by Kousalya J: CertiChain, Day and Night Simulation, and WIFIWATCH – Local Network Device Monitor." />
+  <title>Projects — Kousalya J</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="sample-banner" role="note">
+    <div class="container">
+      <span><strong>Setup Notice:</strong> Add repository links, years, roles, technologies, and outcomes for your academic projects before publishing.</span>
+      <button type="button" id="dismiss-banner" aria-label="Dismiss setup notice">Dismiss</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand" aria-label="Kousalya J Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="currentColor" style="color: var(--accent);" />
+          <path d="M13 11.5H16.2V19.1L23.5 11.5H27.4L20.1 19L27.8 28.5H23.7L17.9 21.1L16.2 22.8V28.5H13V11.5Z" fill="#ffffff" />
+          <circle cx="29" cy="25.5" r="2.7" fill="#f0ad5e" />
+        </svg>
+        <span class="brand-text">
+          <span>Kousalya J</span>
+          <small>Portfolio · CV</small>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <span class="eyebrow">Work Archive</span>
+        <h1>Projects</h1>
+        <p class="lead mb-0">Filter by category or search by keyword using live jQuery filtering. Click a project card to inspect details.</p>
+      </div>
+      <div class="page-hero-actions">
+        <a href="resume.html" class="btn btn-outline">Back to Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <!-- Interactive Filter & Search Bar -->
+      <div class="filter-bar">
+        <div class="filter-group" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-project-filter="all">All</button>
+          <button type="button" class="filter-btn" data-project-filter="blockchain">Blockchain</button>
+          <button type="button" class="filter-btn" data-project-filter="graphics">Computer Graphics</button>
+          <button type="button" class="filter-btn" data-project-filter="networks">Computer Networks</button>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+          <label for="project-search" class="sr-only">Search projects</label>
+          <input type="search" id="project-search" class="search-input" placeholder="Search by title or keyword..." />
+          <span class="mono" id="projects-count" style="color: var(--text-faint);">3 projects shown</span>
+        </div>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="grid-3">
+        <article class="card card-interactive project-card"
+          data-category="blockchain"
+          data-role="[Add your role in this project]"
+          data-stack="Blockchain, [Add specific technologies/frameworks used]"
+          data-outcome="[Add project status, results, or key learnings]"
+          data-details="CertiChain is a Blockchain-Based Certificate Verification System. [Replace this placeholder with a brief summary of how your implementation issues, stores, and verifies certificates, plus the features you built.]">
+          <div class="project-banner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <polyline points="9 12 11 14 15 10" />
+            </svg>
+            <span class="project-year">[Add Year]</span>
+          </div>
+          <h3>CertiChain – Blockchain-Based Certificate Verification System</h3>
+          <p>A blockchain-based system designed for verifying digital certificates. Update this card with your exact architecture, role, and repository link.</p>
+          <ul class="tag-list">
+            <li class="tag tag-accent">Blockchain</li>
+            <li class="tag">Certificate Verification</li>
+            <li class="tag">[Add Tech]</li>
+          </ul>
+          <div class="project-card-footer">
+            <button type="button" class="btn btn-outline btn-sm" data-open-modal>View Details</button>
+            <a href="contact.html" class="btn-ghost btn-sm">Link TBD</a>
+          </div>
+        </article>
+
+        <article class="card card-interactive project-card"
+          data-category="graphics"
+          data-role="[Add your role in this project]"
+          data-stack="[Add technologies / graphics library used]"
+          data-outcome="[Add project status, results, or key learnings]"
+          data-details="Academic Mini Project in Computer Graphics. A computer graphics project that demonstrates the visual transition between daytime and nighttime scenes. [Add implementation details and specific techniques used.]">
+          <div class="project-banner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="project-year">[Add Year]</span>
+          </div>
+          <h3>Day and Night Simulation</h3>
+          <p>A computer graphics project that demonstrates the visual transition between daytime and nighttime scenes.</p>
+          <ul class="tag-list">
+            <li class="tag tag-accent">Computer Graphics</li>
+            <li class="tag">Academic Mini Project</li>
+            <li class="tag">[Add Tech]</li>
+          </ul>
+          <div class="project-card-footer">
+            <button type="button" class="btn btn-outline btn-sm" data-open-modal>View Details</button>
+            <a href="contact.html" class="btn-ghost btn-sm">Link TBD</a>
+          </div>
+        </article>
+
+        <article class="card card-interactive project-card"
+          data-category="networks"
+          data-role="[Add your role in this project]"
+          data-stack="[Add technologies / tools used]"
+          data-outcome="[Add project status, results, or key learnings]"
+          data-details="Academic Project in Computer Networks. A network monitoring project designed to observe and display devices connected to a local Wi-Fi network. [Add implementation details and specific tools used.]">
+          <div class="project-banner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+              <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+              <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+              <line x1="12" y1="20" x2="12.01" y2="20" />
+            </svg>
+            <span class="project-year">[Add Year]</span>
+          </div>
+          <h3>WIFIWATCH – Local Network Device Monitor</h3>
+          <p>A network monitoring project designed to observe and display devices connected to a local Wi-Fi network.</p>
+          <ul class="tag-list">
+            <li class="tag tag-accent">Computer Networks</li>
+            <li class="tag">Academic Project</li>
+            <li class="tag">[Add Tech]</li>
+          </ul>
+          <div class="project-card-footer">
+            <button type="button" class="btn btn-outline btn-sm" data-open-modal>View Details</button>
+            <a href="contact.html" class="btn-ghost btn-sm">Link TBD</a>
+          </div>
+        </article>
+      </div>
+
+      <p id="projects-empty" class="text-center mt-3" style="display: none;">
+        No projects matched your current search or filter. Try selecting <strong>All</strong> or clearing the search box.
+      </p>
+
+      <section class="card mt-3" aria-labelledby="add-project-note">
+        <h2 id="add-project-note" style="font-size: 1.2rem;">More Projects Coming Soon</h2>
+        <p class="mb-0">
+          This section intentionally lists only verified project information. You can duplicate the
+          <code>&lt;article class="card card-interactive project-card"&gt;</code> block in
+          <code>projects.html</code> whenever you are ready to showcase additional academic or personal projects.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Accessible Modal Dialog -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="icon-btn modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <span class="project-year" id="modal-year">[Add Year]</span>
+      <h2 id="modal-title" class="mt-1">Project Title</h2>
+      <p style="font-size: 0.9rem; color: var(--accent); font-weight: 600;">Role: <span id="modal-role"></span></p>
+      <p id="modal-desc"></p>
+      <p><strong>Outcome / Status:</strong> <span id="modal-outcome"></span></p>
+      <ul class="tag-list" id="modal-stack"></ul>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mb-0">&copy; <span class="current-year">2026</span> Kousalya J. Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

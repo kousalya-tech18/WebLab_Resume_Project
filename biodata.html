@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Public academic Bio-Data of Kousalya J, B.E. CSE student at Government Engineering College, Hassan." />
+  <title>Bio-Data — Kousalya J</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/print.css" media="print" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="sample-banner" role="note">
+    <div class="container">
+      <span><strong>Privacy Notice:</strong> Private details (date of birth, home address, and family details) are intentionally omitted from this public Bio-Data page.</span>
+      <button type="button" id="dismiss-banner" aria-label="Dismiss privacy notice">Dismiss</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand" aria-label="Kousalya J Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="currentColor" style="color: var(--accent);" />
+          <path d="M13 11.5H16.2V19.1L23.5 11.5H27.4L20.1 19L27.8 28.5H23.7L17.9 21.1L16.2 22.8V28.5H13V11.5Z" fill="#ffffff" />
+          <circle cx="29" cy="25.5" r="2.7" fill="#f0ad5e" />
+        </svg>
+        <span class="brand-text">
+          <span>Kousalya J</span>
+          <small>Portfolio · CV</small>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <span class="eyebrow">Academic &amp; Public Profile</span>
+        <h1>Bio-Data</h1>
+        <p class="lead mb-0">
+          Structured public Bio-Data formatted for web viewing and A4 printing. Sensitive personal information is withheld for privacy.
+        </p>
+      </div>
+      <div class="page-hero-actions">
+        <button type="button" class="btn btn-primary" data-action="print">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          Print Bio-Data
+        </button>
+        <button type="button" class="btn btn-outline" id="download-biodata-txt">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download .TXT
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <article class="biodata-sheet" aria-label="Public Bio-Data Sheet">
+        <!-- Sheet Header -->
+        <div class="biodata-top">
+          <div>
+            <h2>Kousalya J</h2>
+            <p class="mb-0" style="color: var(--accent); font-weight: 600;">Bachelor of Engineering (B.E.) · Computer Science and Engineering (CSE)</p>
+            <p class="mt-1 mb-0 mono">Government Engineering College, Hassan · 5th Semester · Class of 2028</p>
+          </div>
+          <figure class="biodata-photo" style="margin: 0;">
+            <svg width="78" height="92" viewBox="0 0 78 92" fill="none" role="img" aria-label="Optional photograph placeholder">
+              <circle cx="39" cy="34" r="16" fill="#1e3a5f" opacity="0.25" />
+              <path d="M12 80c3-16 14-24 27-24s24 8 27 24" fill="#1e3a5f" opacity="0.25" />
+            </svg>
+            <figcaption style="font-size: 0.68rem; color: var(--text-faint); margin-top: 2px;">Optional Photo</figcaption>
+          </figure>
+        </div>
+
+        <!-- Candidate & Academic Details -->
+        <section class="biodata-block" aria-labelledby="personal-heading">
+          <h3 class="biodata-heading" id="personal-heading">Candidate &amp; Academic Profile</h3>
+          <dl class="dl-grid">
+            <div class="dl-row">
+              <dt>Full Name</dt>
+              <dd>Kousalya J</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Course</dt>
+              <dd>Bachelor of Engineering (B.E.)</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Branch</dt>
+              <dd>Computer Science and Engineering (CSE)</dd>
+            </div>
+            <div class="dl-row">
+              <dt>College</dt>
+              <dd>Government Engineering College, Hassan</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Current Semester</dt>
+              <dd>5th Semester</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Expected Graduation</dt>
+              <dd><time datetime="2028">2028</time></dd>
+            </div>
+            <div class="dl-row">
+              <dt>Technical Skills</dt>
+              <dd>HTML, CSS, JavaScript, Python, Java, C, Git, GitHub</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Languages Known</dt>
+              <dd>[Add languages known]</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- Privacy Notice for Sensitive Details -->
+        <section class="biodata-block" aria-labelledby="privacy-heading">
+          <h3 class="biodata-heading" id="privacy-heading">Private Personal Details</h3>
+          <div class="declaration-box">
+            <p class="mb-0">
+              To protect personal privacy on a publicly accessible website, sensitive particulars — including date of birth,
+              private home address, and family details — are intentionally <strong>not published</strong> here. These
+              details can be provided privately through official academic or recruitment channels when required.
+            </p>
+          </div>
+        </section>
+
+        <!-- Contact Particulars -->
+        <section class="biodata-block" aria-labelledby="contact-heading">
+          <h3 class="biodata-heading" id="contact-heading">Public Contact Particulars</h3>
+          <dl class="dl-grid">
+            <div class="dl-row">
+              <dt>Email Address</dt>
+              <dd>[Add Public Email]</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Phone Number</dt>
+              <dd>[Add Public Phone — Optional]</dd>
+            </div>
+            <div class="dl-row">
+              <dt>GitHub Profile</dt>
+              <dd>[Add GitHub Profile URL]</dd>
+            </div>
+            <div class="dl-row">
+              <dt>LinkedIn Profile</dt>
+              <dd>[Add LinkedIn Profile URL]</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- Educational Qualifications Table -->
+        <section class="biodata-block" aria-labelledby="acad-heading">
+          <h3 class="biodata-heading" id="acad-heading">Educational Qualifications</h3>
+          <div class="table-wrap">
+            <table>
+              <caption>Summary of Academic Records</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Qualification</th>
+                  <th scope="col">Institution / Board</th>
+                  <th scope="col">Year / Status</th>
+                  <th scope="col">Score / Grade</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>B.E. Computer Science and Engineering (CSE)</td>
+                  <td>Government Engineering College, Hassan</td>
+                  <td>5th Semester · Expected 2028</td>
+                  <td>[Add CGPA]</td>
+                </tr>
+                <tr>
+                  <td>Pre-University / Class XII</td>
+                  <td>[Add Institution / Board]</td>
+                  <td>[Add Year]</td>
+                  <td>[Add Percentage / Grade]</td>
+                </tr>
+                <tr>
+                  <td>Class X / SSLC</td>
+                  <td>[Add School / Board]</td>
+                  <td>[Add Year]</td>
+                  <td>[Add Percentage / Grade]</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Project & Additional Details -->
+        <section class="biodata-block" aria-labelledby="interests-heading">
+          <h3 class="biodata-heading" id="interests-heading">Project, Strengths &amp; Interests</h3>
+          <dl class="dl-grid">
+            <div class="dl-row">
+              <dt>Featured Project</dt>
+              <dd>CertiChain – Blockchain-Based Certificate Verification System</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Core Strengths</dt>
+              <dd>[Add core strengths]</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Hobbies &amp; Interests</dt>
+              <dd>[Add hobbies and interests]</dd>
+            </div>
+            <div class="dl-row">
+              <dt>Availability</dt>
+              <dd>[Add internship / role preference]</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- Declaration -->
+        <section class="biodata-block" aria-labelledby="decl-heading">
+          <h3 class="biodata-heading" id="decl-heading">Declaration</h3>
+          <div class="declaration-box">
+            <p class="mb-0">
+              I hereby declare that the information furnished above is true and accurate to the best of my knowledge
+              and belief.
+            </p>
+          </div>
+
+          <div class="signature-row">
+            <div>
+              <p class="mb-0"><strong>Place:</strong> [Add Place]</p>
+              <p class="mb-0"><strong>Date:</strong> [Add Date]</p>
+            </div>
+            <div class="signature-line">
+              <span class="signature-script">Kousalya J</span>
+              <p class="mb-0" style="font-size: 0.85rem; color: var(--text-faint);">(Signature of Candidate)</p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mb-0">&copy; <span class="current-year">2026</span> Kousalya J. Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

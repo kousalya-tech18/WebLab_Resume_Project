@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website of Kousalya J featuring Resume, Bio-Data, Projects, and Contact information built with HTML5, CSS3, JavaScript, and jQuery." />
+  <title>Kousalya J — Resume &amp; Bio-Data Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="sample-banner" role="note">
+    <div class="container">
+      <span><strong>Setup Notice:</strong> Some fields use placeholders (such as email, CGPA, and profile links). Fill them in before publishing.</span>
+      <button type="button" id="dismiss-banner" aria-label="Dismiss setup notice">Dismiss</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand" aria-label="Kousalya J Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="currentColor" style="color: var(--accent);" />
+          <path d="M13 11.5H16.2V19.1L23.5 11.5H27.4L20.1 19L27.8 28.5H23.7L17.9 21.1L16.2 22.8V28.5H13V11.5Z" fill="#ffffff" />
+          <circle cx="29" cy="25.5" r="2.7" fill="#f0ad5e" />
+        </svg>
+        <span class="brand-text">
+          <span>Kousalya J</span>
+          <small>Portfolio · CV</small>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-Data</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Resume &amp; Bio-Data Website</span>
+          <h1>Hello, I am Kousalya J.</h1>
+          <p class="lead">
+            I am a <strong>5th Semester Bachelor of Engineering (B.E.)</strong> student in
+            <strong>Computer Science and Engineering (CSE)</strong> at
+            <strong>Government Engineering College, Hassan</strong>, graduating in <strong>2028</strong>.
+            Explore my Resume, Bio-Data, and academic projects including <strong>CertiChain</strong>, <strong>Day and Night Simulation</strong>, and <strong>WIFIWATCH</strong> below.
+          </p>
+
+          <div class="hero-cta">
+            <a href="resume.html" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+              View Resume
+            </a>
+            <a href="biodata.html" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+              View Bio-Data
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Government Engineering College, Hassan
+            </span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+              B.E. CSE · 5th Semester (Class of 2028)
+            </span>
+            <button type="button" class="btn-ghost btn-sm" data-copy="your-email@example.com" data-copy-label="Placeholder email copied">
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Student profile summary">
+          <div class="avatar-wrap">
+            <svg viewBox="0 0 120 120" fill="none" role="img" aria-label="Profile avatar placeholder for Kousalya J">
+              <circle cx="60" cy="60" r="60" fill="#eef3f8" />
+              <circle cx="60" cy="46" r="20" fill="#1e3a5f" opacity="0.9" />
+              <path d="M24 102c4-20 19-30 36-30s32 10 36 30" fill="#1e3a5f" opacity="0.9" />
+              <circle cx="88" cy="30" r="7" fill="#b45309" />
+            </svg>
+          </div>
+          <span class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            B.E. CSE Student
+          </span>
+          <h2>Kousalya J</h2>
+          <p class="profile-role">5th Semester · GEC Hassan</p>
+
+          <div class="quick-facts">
+            <div>
+              <span class="fact-num">5th</span>
+              <span class="fact-label">Semester</span>
+            </div>
+            <div>
+              <span class="fact-num">2028</span>
+              <span class="fact-label">Graduation</span>
+            </div>
+            <div>
+              <span class="fact-num">8</span>
+              <span class="fact-label">Core Skills</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Navigation Cards Section -->
+    <section class="section section-alt" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Directory</span>
+            <h2 id="explore-heading">Explore the Website</h2>
+          </div>
+          <p>Organized across dedicated semantic HTML pages with print-ready Resume and Bio-Data layouts.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card card-interactive">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+            </div>
+            <h3>Resume / CV</h3>
+            <p>Career objective, B.E. CSE education, filterable skills, CertiChain project, and sections ready for future updates.</p>
+            <a href="resume.html" class="card-link">Open Resume →</a>
+          </article>
+
+          <article class="card card-interactive">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <circle cx="9" cy="10" r="2" />
+                <path d="M15 8h2M15 12h2M7 16h10" />
+              </svg>
+            </div>
+            <h3>Bio-Data</h3>
+            <p>Privacy-conscious academic and public Bio-Data sheet with declaration, print view, and <code>.txt</code> export.</p>
+            <a href="biodata.html" class="card-link">Open Bio-Data →</a>
+          </article>
+
+          <article class="card card-interactive">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>Projects</h3>
+            <p>Academic projects including CertiChain, Day and Night Simulation, and WIFIWATCH with live filtering and search.</p>
+            <a href="projects.html" class="card-link">Browse Projects →</a>
+          </article>
+
+          <article class="card card-interactive">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <h3>Contact</h3>
+            <p>Placeholder contact channels, interactive validated inquiry form, and quick FAQs.</p>
+            <a href="contact.html" class="card-link">Get in Touch →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Skills / Highlights -->
+    <section class="section" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Snapshot</span>
+            <h2 id="highlights-heading">Technical Skills &amp; Featured Work</h2>
+          </div>
+          <a href="resume.html#skills" class="btn btn-outline btn-sm">See All Skills</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Web Development</h3>
+            <p>Foundational web technologies for building structured, styled, and interactive web pages.</p>
+            <ul class="tag-list">
+              <li class="tag tag-accent">HTML</li>
+              <li class="tag tag-accent">CSS</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Programming Languages</h3>
+            <p>Core programming languages used in Computer Science and Engineering coursework and problem solving.</p>
+            <ul class="tag-list">
+              <li class="tag tag-accent">Python</li>
+              <li class="tag tag-accent">Java</li>
+              <li class="tag">C</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Version Control &amp; Projects</h3>
+            <p>Source control workflow and three academic projects across blockchain, graphics, and networking.</p>
+            <ul class="tag-list">
+              <li class="tag tag-accent">Git</li>
+              <li class="tag tag-accent">GitHub</li>
+              <li class="tag tag-highlight">CertiChain</li>
+              <li class="tag tag-highlight">Day &amp; Night Sim</li>
+              <li class="tag tag-highlight">WIFIWATCH</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mb-0">&copy; <span class="current-year">2026</span> Kousalya J. Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

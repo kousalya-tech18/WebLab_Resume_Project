@@ -286,8 +286,51 @@ if (typeof window.jQuery !== "undefined") {
       if (e.target === this) closeModal();
     });
     $doc.on("keydown", function (e) {
-      if (e.key === "Escape" && $modal.hasClass("is-open")) {
-        closeModal();
+      if (e.key === "Escape") {
+        if ($modal.hasClass("is-open")) {
+          closeModal();
+        }
+        if ($certModal.hasClass("is-open")) {
+          closeCertModal();
+        }
+      }
+    });
+
+    // 14b. Certificate lightbox modal
+    var $certModal = $("#cert-modal");
+
+    function closeCertModal() {
+      $certModal.removeClass("is-open").attr("aria-hidden", "true");
+      $("body").css("overflow", "");
+    }
+
+    $doc.on("click", "[data-open-cert]", function () {
+      var $card = $(this).closest(".cert-card");
+      var imgSrc = $card.find("img").attr("src") || "";
+      var imgAlt = $card.find("img").attr("alt") || "Certificate image";
+      var title = $card.find("h3").text();
+      var issuer = $card.find(".cert-issuer").text();
+      var date = $card.find(".cert-date").text();
+
+      $("#cert-modal-title").text(title);
+      $("#cert-modal-issuer").text(issuer);
+      $("#cert-modal-date").text(date);
+      $("#cert-modal-img").attr({ src: imgSrc, alt: imgAlt });
+      $("#cert-modal-open-link").attr("href", imgSrc);
+
+      $certModal.addClass("is-open").attr("aria-hidden", "false");
+      $("body").css("overflow", "hidden");
+      $certModal.find(".modal-close").trigger("focus");
+    });
+
+    $certModal.on("click", ".modal-close", closeCertModal);
+    $certModal.on("click", function (e) {
+      if (e.target === this) closeCertModal();
+    });
+    $doc.on("keydown", ".cert-thumb[role='button']", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        $(this).trigger("click");
       }
     });
 
@@ -453,5 +496,44 @@ if (typeof window.jQuery !== "undefined") {
     document.querySelectorAll(".current-year").forEach(function (el) {
       el.textContent = String(new Date().getFullYear());
     });
+
+    // Offline fallback for Certificate Lightbox Modal
+    var certModal = document.getElementById("cert-modal");
+    if (certModal) {
+      var closeCert = function () {
+        certModal.classList.remove("is-open");
+        certModal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      };
+      document.querySelectorAll("[data-open-cert]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          var card = el.closest(".cert-card");
+          if (!card) return;
+          var img = card.querySelector("img");
+          var titleEl = card.querySelector("h3");
+          var issuerEl = card.querySelector(".cert-issuer");
+          var dateEl = card.querySelector(".cert-date");
+          var src = img ? img.getAttribute("src") : "";
+          document.getElementById("cert-modal-title").textContent = titleEl ? titleEl.textContent : "";
+          document.getElementById("cert-modal-issuer").textContent = issuerEl ? issuerEl.textContent : "";
+          document.getElementById("cert-modal-date").textContent = dateEl ? dateEl.textContent : "";
+          var modalImg = document.getElementById("cert-modal-img");
+          modalImg.setAttribute("src", src);
+          modalImg.setAttribute("alt", img ? img.getAttribute("alt") : "Certificate");
+          document.getElementById("cert-modal-open-link").setAttribute("href", src);
+          certModal.classList.add("is-open");
+          certModal.setAttribute("aria-hidden", "false");
+          document.body.style.overflow = "hidden";
+        });
+      });
+      var closeBtn = certModal.querySelector(".modal-close");
+      if (closeBtn) closeBtn.addEventListener("click", closeCert);
+      certModal.addEventListener("click", function (e) {
+        if (e.target === certModal) closeCert();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && certModal.classList.contains("is-open")) closeCert();
+      });
+    }
   });
 }

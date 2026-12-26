@@ -1478,6 +1478,210 @@ tbody tr:hover {
   transform: translateX(-50%) translateY(0);
 }
 
+/* Certificate Lightbox & Cards */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.35rem;
+}
+
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.cert-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.cert-thumb {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.cert-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.35s ease;
+}
+
+.cert-card:hover .cert-thumb img {
+  transform: scale(1.03);
+}
+
+.cert-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.15rem 1.25rem 1.25rem;
+}
+
+.cert-body h3 {
+  font-size: 1.02rem;
+  line-height: 1.35;
+  margin: 0 0 0.35rem;
+}
+
+.cert-issuer {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--accent);
+  margin: 0 0 0.35rem;
+}
+
+.cert-date {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-faint);
+  margin: 0 0 1rem;
+}
+
+.cert-actions {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.cert-modal-dialog {
+  max-width: 900px;
+  padding: 1.75rem;
+}
+
+.cert-modal-img-wrap {
+  margin: 1rem 0;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cert-modal-img-wrap img {
+  max-height: 65vh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Education Icon Badge & CGPA Subtable */
+.edu-heading-row {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.edu-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.edu-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.edu-meta-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.25rem;
+  margin: 0.4rem 0 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.cgpa-table-wrap {
+  margin-top: 0.95rem;
+  max-width: 420px;
+}
+
+.cgpa-table-wrap caption {
+  font-size: 0.84rem;
+  padding: 0.5rem 0.85rem;
+}
+
+.cgpa-table-wrap th,
+.cgpa-table-wrap td {
+  padding: 0.55rem 0.85rem;
+  font-size: 0.9rem;
+}
+
+/* Hobbies & Interests Grid */
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.15rem;
+}
+
+.hobby-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.95rem;
+  padding: 1.15rem 1.25rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.hobby-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--border-strong);
+}
+
+.hobby-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--highlight-soft);
+  color: var(--highlight);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hobby-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.hobby-card h3 {
+  font-size: 1rem;
+  margin: 0 0 0.25rem;
+}
+
+.hobby-card p {
+  font-size: 0.89rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
 /* Utility Helpers */
 .sr-only {
   position: absolute;
@@ -1567,7 +1771,9 @@ tbody tr:hover {
   .grid-3,
   .grid-4,
   .skills-grid,
-  .form-grid {
+  .form-grid,
+  .cert-grid,
+  .hobby-grid {
     grid-template-columns: 1fr;
   }
 

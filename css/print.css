@@ -118,6 +118,22 @@
     padding: 5pt 7pt;
   }
 
+  .cert-grid,
+  .hobby-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8pt;
+  }
+
+  .cert-card,
+  .hobby-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cert-actions {
+    display: none !important;
+  }
+
   .biodata-top {
     border-bottom: 1.5pt solid #1e3a5f;
     padding-bottom: 10pt;

@@ -139,4 +139,10 @@
     padding-bottom: 10pt;
     margin-bottom: 12pt;
   }
+
+  .resume-photo {
+    width: 72pt;
+    height: 88pt;
+    box-shadow: none;
+  }
 }

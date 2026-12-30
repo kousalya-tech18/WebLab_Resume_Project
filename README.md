@@ -37,7 +37,7 @@ Web_1/
 
 This website is configured for **Kousalya J** (B.E. CSE, 5th Semester, Government Engineering College, Hassan, Class of 2028) with placeholders left for details that should not be invented or published privately:
 
-1. Search for `[Add` across the HTML files to fill in optional public details (email, GitHub/LinkedIn URLs, CGPA, prior schooling, skill self-rating `data-level="0–100"`, CertiChain details/repo link, certifications, achievements, languages, strengths, and hobbies).
+1. Search for `[Add` across the HTML files to fill in remaining optional details (skill self-rating `data-level="0–100"`, project tech details/repo links, languages, strengths, and availability).
 2. Keep private information (date of birth, home address, family details) off public pages unless submitting privately.
 3. Update `data-copy="your-email@example.com"` in `index.html` and `contact.html` once you choose a public email.
 4. To remove the top notice banner, delete the `<div class="sample-banner">...</div>` block from each HTML file.
